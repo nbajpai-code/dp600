@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fabricops-dp600"
+version = "1.0.0"
+description = "Microsoft Fabric (DP-600) Capacity SKU Sizer and Medallion Lakehouse Governance Auditor"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+fabricops-cli = "fabricops.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fabricops*"]
